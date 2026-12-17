@@ -1,5 +1,8 @@
 # GitLab CI configuration to build the curriculum as a PDF from LaTeX sources.
-image: aergus/latex:2024-05-12
+#
+# See: https://gitlab.com/aergus/dockerfiles/-/blob/master/latex/Dockerfile
+#      https://hub.docker.com/r/aergus/latex/tags
+image: aergus/latex:2026-12-13
 
 stages:
   - build
@@ -7,8 +10,9 @@ stages:
 build-pdf:
   stage: build
   script:
-    - pdflatex cv.tex
-      # mv is needes because I cannot specify output name in pdflatex.
+    - latexmk -pdf cv.tex
+      # I know -jobname option is available but I prefer to manually rename the
+      # output file.
     - mv cv.pdf cv_emanuele_petriglia.pdf
   artifacts:
     paths:
