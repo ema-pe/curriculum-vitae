@@ -1,4 +1,12 @@
+% Curriculum vitae of Emanuele Petriglia, based on the CurVe class.
+%
+% Compiler: pdfLaTeX is recommended (on Overleaf: Menu > Compiler > pdfLaTeX).
+%           From the command line: latexmk -pdf cv.tex
+% Language: the whole CV is written in English.
 \documentclass[a4paper,skipsamekey,11pt,english]{curve}
+
+% Date of the last update, shown in the header. Format: YYYY-MM-DD.
+\newcommand{\cvdate}{2026-12-17}
 
 % Most commands and style definitions are in settings.sty.
 \usepackage{settings}
@@ -53,7 +61,7 @@
 	
 	% Use a table to align all icons (birth, email, website, etc.) into two columns.
 	\begin{tabular}{@{}ll@{}}
-		\makefield{\faBirthdayCake}{1998} \makefield{\faMapMarker}{Milan, Italy} & \makefield{\faClock}{CV updated to 2026-12-11} \\
+		\makefield{\faBirthdayCake}{1998} \makefield{\faMapMarker}{Milan, Italy} & \makefield{\faClock}{CV updated to \cvdate} \\
 
 		\makefield{\faEnvelope[regular]}{\href{mailto:inbox@emanuelepetriglia.com}{\small\texttt{inbox@emanuelepetriglia.com}}}
 		& \makefield{\faGlobe}{\href{https://www.emanuelepetriglia.com/}{\small\texttt{www.emanuelepetriglia.com}}} \\
@@ -77,7 +85,7 @@
 
 \begin{document}
 
-% Warning: each rubric must be in its own separate file.
+% WARNING: each rubric must be in its own separate file.
 % See 2.2.1 section in CurVe's docs.
 
 \thispagestyle{firstpage}
